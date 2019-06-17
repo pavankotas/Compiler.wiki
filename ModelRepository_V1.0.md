@@ -6,7 +6,7 @@
 4. View the data in MongoDB. Please follow below steps to view the data:
     * Open url: https://cloud.mongodb.com and signup
     * Share your email address(which you have used to create mongodb account) to dm6f9@mail.umkc.edu,to get access to view the DB.
-    * Once you get the access then navigate to _"viprahub>Kerasfitmodels"_ and reload the table to view the stored parameters.
+    * Once you get the access then navigate to _"viprahub-->Kerasfitmodels"_ and reload the table to view the stored parameters.
 
 _**Note:**_ Currently we are extracting only "fit" and "fit_generator" parameters using AST and storing them into DB.
 
