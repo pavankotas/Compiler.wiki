@@ -7,16 +7,10 @@
 
 1. Clone this _"Compiler"_ repository
 2. Install required packages like Keras, numpy, pandas etc.. 
-3. Open and kep ready MongoDB Compass Community to view the data stored in the MongoDB.
-4. Run  _"modelkb.py"_  file to execute and view the result.
+3. Open and keep ready MongoDB Compass Community to view the data stored in the MongoDB.
+4. Run  _"sample.py"_  file to execute and view the result.
 Image
 5. Open MongoDB and navigate to _"viprahub>Kerasfitmodels"_ and reload the table to view the stored parameters.
-
-Brief explanation of each file:
-1. modelkb.py: 
-2. Parser.py: 
-3. spam.csv: 
-
 
 _**Note:**_ Currently we are extracting only "fit" and "fit_generator" parameters using AST and storing them into DB.
 
