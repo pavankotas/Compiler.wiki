@@ -1,7 +1,7 @@
 ## Prerequisites:
 1. Pycharm
 2. Local MongoDB (How to install MongoDB locally: [Click here](https://www.youtube.com/watch?v=FwMwO8pXfq0))
-3. MongoDB Compass Community, which is sophisticated GUI to better visualization of DB data. (Can be install while installing local MongoDB)
+3. MongoDB Compass Community, which is sophisticated GUI to better visualization of DB data. (Can be installed while installing local MongoDB)
 
 ## Steps to be followed to run the code:
 
